@@ -1,2 +1,2 @@
-# Plant Dataset:
+# Plant Dataset
 https://www.kaggle.com/datasets/marquis03/plants-classification
